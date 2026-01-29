@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "rlm": {
+      "command": "python",
+      "args": ["-m", "rlm_mcp.server"]
+    }
+  }
+}
